@@ -6,6 +6,10 @@ This project presents an interactive Tableau dashboard designed to analyze retai
 
 The objective is to transform raw transactional data into meaningful visual insights that support data-driven business decisions.
 
+## Dashboard Preview
+
+![Retail Sales Dashboard](dashboard.png)
+
 ## Dataset
 
 - Total records: 99,457
