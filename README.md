@@ -6,6 +6,10 @@ This project presents an interactive Tableau dashboard designed to analyze retai
 
 The objective is to transform raw transactional data into meaningful visual insights that support data-driven business decisions.
 
+**Data Source:** [Customer Buying Dataset – Kaggle](https://www.kaggle.com/datasets/msahmed/customer-buying-dataset)
+
+**Dataset Platform:** Kaggle
+
 ## Dashboard Preview
 
 ![Retail Sales Dashboard](dashboard.png)
